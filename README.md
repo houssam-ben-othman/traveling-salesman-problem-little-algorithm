@@ -91,6 +91,7 @@ Console.WriteLine(best.Cost); // 45
 ## Next step: the Paris metro
 
 The repository includes the stations of the 16 Paris metro lines, with travel times for lines 1 and 2 only. This data is not connected to the solver yet.
+The goal is to answer a concrete question: what is the fastest metro route to visit a list of Paris landmarks and come back?
 
 ## Credits
 
